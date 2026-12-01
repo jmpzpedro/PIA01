@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+documentacion/*.docx
+.ipynb_checkpoints/

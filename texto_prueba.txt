@@ -1,0 +1,9 @@
+La Inteligencia Artificial (IA) está cambiando la forma en que trabajamos con los datos.
+¿Por qué Python? Porque Python es sencillo, tiene una comunidad enorme y bibliotecas
+como NumPy, pandas o scikit-learn que facilitan el Aprendizaje Automático.
+
+Un modelo aprende a partir de datos: cuantos más datos de calidad tenga, mejor será el modelo.
+El aprendizaje supervisado usa datos etiquetados; el aprendizaje no supervisado, no.
+¡La inteligencia artificial necesita DATOS, datos y más datos!
+
+Otros lenguajes, como R, Octave o Java, también se usan en IA, pero Python es hoy el más popular.
